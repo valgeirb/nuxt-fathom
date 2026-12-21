@@ -1,6 +1,22 @@
 # Changelog
 
 
+## v0.0.4
+
+[compare changes](https://github.com/valgeirb/nuxt-fathom/compare/v0.0.3...v0.0.4)
+
+### 🩹 Fixes
+
+- Resolve runtime types, refresh Nuxt dependencies and test tracking behavior ([2d2995c](https://github.com/valgeirb/nuxt-fathom/commit/2d2995c))
+
+### 🏡 Chore
+
+- **release:** V0.0.3 ([9dfc615](https://github.com/valgeirb/nuxt-fathom/commit/9dfc615))
+
+### ❤️ Contributors
+
+- Valgeir Bjornsson ([@valgeirb](https://github.com/valgeirb))
+
 ## v0.0.3
 
 [compare changes](https://github.com/valgeirb/nuxt-fathom/compare/v0.0.2...v0.0.3)
