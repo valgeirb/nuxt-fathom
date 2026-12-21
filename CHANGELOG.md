@@ -1,5 +1,8 @@
 # Changelog
 
+## v0.0.5
+
+- Fix automatic pageviews using the previous page's canonical URL during client-side navigation.
 
 ## v0.0.4
 
@@ -53,4 +56,3 @@
 - Valgeir Bjornsson ([@valgeirb](http://github.com/valgeirb))
 
 ## v0.0.1
-

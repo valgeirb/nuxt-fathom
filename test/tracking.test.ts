@@ -32,7 +32,7 @@ it('skips initialization and navigation tracking without a site ID', async () =>
 })
 
 it('passes load options through and tracks each path change once', async () => {
-  await plugin({} as Parameters<typeof plugin>[0])
+  await plugin({ vueApp: { config: { globalProperties: {} } } } as Parameters<typeof plugin>[0])
   expect(load).toHaveBeenCalledWith('TEST', { auto: false })
   expect(trackPageview).not.toHaveBeenCalled()
   route.path = '/about'
