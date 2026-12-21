@@ -142,9 +142,15 @@ pnpm run dev:build
 # Run ESLint
 pnpm run lint
 
+# Install Chromium once for the browser tests
+pnpm exec playwright install chromium --only-shell
+
 # Run Vitest
 pnpm run test
 pnpm run test:watch
+
+# Optional: run the navigation tests with a local copy of Fathom's script
+FATHOM_SCRIPT=/path/to/script.js pnpm test navigation
 
 # Release new version
 pnpm run release
