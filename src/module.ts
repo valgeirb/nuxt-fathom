@@ -5,16 +5,8 @@ import {
   createResolver,
 } from "@nuxt/kit";
 import { defu } from "defu";
-import type { LoadOptions } from "fathom-client";
-
-export type Options = LoadOptions & {
-  manual?: boolean;
-};
-
-export interface ModuleOptions {
-  siteId: string;
-  config?: Options;
-}
+import type { ModuleOptions } from "./runtime/types";
+export type { ModuleOptions, Options } from "./runtime/types";
 
 export default defineNuxtModule<ModuleOptions>({
   meta: {

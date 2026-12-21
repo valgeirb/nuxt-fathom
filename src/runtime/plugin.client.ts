@@ -1,7 +1,7 @@
 import { defineNuxtPlugin } from "#app";
 import { useRuntimeConfig, useRoute, watch } from "#imports";
 import { load } from "fathom-client";
-import type { ModuleOptions } from "../module";
+import type { ModuleOptions } from "./types";
 import { useFathom } from "./composables/useFathom";
 
 export default defineNuxtPlugin(() => {
